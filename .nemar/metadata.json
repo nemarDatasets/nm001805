@@ -1,0 +1,64 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Scarpelli, Serena": {},
+    "De Gennaro, Luigi": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.16950856.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001805",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001805",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "DeGennaro_SleepTalking (Scarpelli et al., 2023)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "13.65 GB (46 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "A BIDS-formatted conversion of the DeGennaro_SleepTalking dataset by Scarpelli and De Gennaro, comprising 22 sleep neurophysiology recordings totaling roughly 127 hours. The data were originally deposited on figshare and are redistributed under a CC-BY-4.0 license. The dataset supports research on sleep-related speech (sleep talking).",
+  "keywords": [
+    {
+      "term": "sleep"
+    },
+    {
+      "term": "sleep talking"
+    },
+    {
+      "term": "somniloquy"
+    },
+    {
+      "term": "polysomnography"
+    },
+    {
+      "term": "EEG"
+    }
+  ],
+  "source_hash": "56a4e99e248892330d4dc9c9986cbbc85e99ff4ad0bc9dc15efba7dddefef2f4"
+}
