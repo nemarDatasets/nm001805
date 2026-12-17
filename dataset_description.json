@@ -1,0 +1,21 @@
+{
+  "Name": "DeGennaro_SleepTalking (Scarpelli et al., 2023)",
+  "BIDSVersion": "1.9.0",
+  "Version": "1.0.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Scarpelli, Serena",
+    "De Gennaro, Luigi"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.6084/m9.figshare.16950856.v1",
+      "DOI": "10.6084/m9.figshare.16950856.v1",
+      "Version": "1"
+    }
+  ],
+  "EthicsApprovals": [
+    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+  ]
+}
