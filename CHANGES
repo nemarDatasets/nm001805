@@ -1,2 +1,10 @@
-1.0.0 2026-12-17
+1.0.1	2026-12-21
+  - Reorganized 22 synthetic subject directories into 12 true participants with BIDS run labels (`run-01`/`run-02` for repeat participants; `run-01` for `sub-05` and `sub-06`).
+  - Updated participant metadata, scans metadata, BrainVision internal filenames, channel metadata, and EEG sidecars for the 22 recordings.
+  - Applied de-identification by pseudonymizing participant IDs and removing recording dates from scans and BrainVision marker/header metadata.
+  - Updated dataset description with version, ethics, provenance, citations, and `CC-BY-4.0` licensing information.
+  - Added repository attributes and the generated `derivatives/neuralreport` quality-control report.
+  - Added comprehensive dataset documentation in `README.md`.
+
+1.0.0	2026-12-17
   - Initial BIDS conversion from https://doi.org/10.6084/m9.figshare.16950856.v1.

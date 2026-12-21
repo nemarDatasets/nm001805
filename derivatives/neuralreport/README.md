@@ -6,7 +6,7 @@ Automated signal quality and feasibility summary for `DeGennaro_SleepTalking (Sc
 - **Modality**: EEG
 - **Tier**: light
 - **NeuralReport Mode**: route_study+validate_study
-- **Subjects Analyzed**: 22
+- **Subjects Analyzed**: 12
 - **Recordings Loaded**: 22 / 22
 - **Total Recording Duration**: 127.2150 hours
 - **Sampling Frequencies (Hz)**: 250.0
