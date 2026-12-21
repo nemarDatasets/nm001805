@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "DeGennaro_SleepTalking (Scarpelli et al., 2023)",
-  "description": "A BIDS-formatted polysomnographic EEG dataset of sleep-talking recordings from 12 participants, comprising 22 overnight recordings (about 127 hours) acquired at Sapienza University of Rome. Recordings include 28 EEG channels, 2 EOG channels and 2 EMG channels sampled at 250 Hz in BrainVision format. The data are a redistribution of the DREAM sleep talking dataset deposited on Figshare.",
+  "description": "A BIDS-formatted polysomnographic EEG dataset of sleep talking recordings from 12 participants, comprising 22 overnight recordings (about 127 hours). Recordings include 28 EEG channels, 2 EOG channels and 2 EMG channels sampled at 250 Hz with an averaged mastoid reference. The data are a redistribution of the DREAM Sleep Talking dataset from Sapienza University of Rome.",
+  "methods_description": "All 22 recordings were acquired in BrainVision format with 32 channels at 250 Hz: 28 EEG channels, 2 EOG channels and 2 EMG channels. EEG used an averaged mastoid reference (A1, A2). Ten participants were recorded over two nights and two participants over one night.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,7 +33,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
-      "term": "dream database"
+      "term": "dreaming"
     }
   ],
   "related_identifiers": [
@@ -75,6 +76,5 @@
     ".vmrk",
     ".yml"
   ],
-  "methods_description": "Overnight sleep recordings with 32 channels at 250 Hz: 28 EEG channels referenced to averaged mastoids (A1, A2), 2 EOG channels and 2 EMG channels. Ten participants were recorded on two nights and two participants on one night. Data are stored in BrainVision format.",
-  "source_hash": "707b4bf27da7f5017045172807fb9d855bea65f09452971962dfdf5abecf6328"
+  "source_hash": "8801c94d3be1e1bc1d8b9184be0c3af586aee01e267773af45835ff523f8e29d"
 }
