@@ -1,10 +1,40 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "DeGennaro_SleepTalking (Scarpelli et al., 2023)",
+  "description": "A BIDS-formatted polysomnographic EEG dataset of sleep-talking recordings from 12 participants, comprising 22 overnight recordings (about 127 hours) acquired at Sapienza University of Rome. Recordings include 28 EEG channels, 2 EOG channels and 2 EMG channels sampled at 250 Hz in BrainVision format. The data are a redistribution of the DREAM sleep talking dataset deposited on Figshare.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Scarpelli, Serena": {},
-    "De Gennaro, Luigi": {}
+    "De Gennaro, Luigi": {
+      "orcid": "0000-0003-3613-6631"
+    }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "sleep talking"
+    },
+    {
+      "term": "polysomnography"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "dream database"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.16950856.v1",
@@ -20,16 +50,18 @@
       "identifier": "https://nemar.org/dataset/nm001805",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1038/s41467-025-61945-1",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
-  "title": "DeGennaro_SleepTalking (Scarpelli et al., 2023)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "13.65 GB (46 files)"
   ],
@@ -40,25 +72,9 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "A BIDS-formatted conversion of the DeGennaro_SleepTalking dataset by Scarpelli and De Gennaro, comprising 22 sleep neurophysiology recordings totaling roughly 127 hours. The data were originally deposited on figshare and are redistributed under a CC-BY-4.0 license. The dataset supports research on sleep-related speech (sleep talking).",
-  "keywords": [
-    {
-      "term": "sleep"
-    },
-    {
-      "term": "sleep talking"
-    },
-    {
-      "term": "somniloquy"
-    },
-    {
-      "term": "polysomnography"
-    },
-    {
-      "term": "EEG"
-    }
-  ],
-  "source_hash": "56a4e99e248892330d4dc9c9986cbbc85e99ff4ad0bc9dc15efba7dddefef2f4"
+  "methods_description": "Overnight sleep recordings with 32 channels at 250 Hz: 28 EEG channels referenced to averaged mastoids (A1, A2), 2 EOG channels and 2 EMG channels. Ten participants were recorded on two nights and two participants on one night. Data are stored in BrainVision format.",
+  "source_hash": "707b4bf27da7f5017045172807fb9d855bea65f09452971962dfdf5abecf6328"
 }
