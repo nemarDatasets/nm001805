@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001805-blue)](https://doi.org/10.82901/nemar.nm001805)
+
 # DeGennaro_SleepTalking (Scarpelli et al., 2023)
 
 This repository contains a BIDS-formatted EEG dataset of sleep talking recordings. It contains 12 participants (`sub-01` through `sub-12`) and 22 BrainVision EEG sleep recordings totaling 127.215 hours (127.22 h).
